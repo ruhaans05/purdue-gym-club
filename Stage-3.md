@@ -46,7 +46,9 @@ The isolated tests use temporary SQLite databases, not your existing project dat
 
 ## AI Usage
 
-OpenAI Codex was used as a coding assistant to help generate and debug the code in this repository and develop tests. I manually tested the Stage 2 workflow for creating, editing, and deleting classes and generating a report. Automated backend tests and a frontend build were also run. Add any other coding assistants used and any further review, modifications, or verification actually performed before submission. The course requires meaningful student contribution, verification against official documentation, and the ability to explain and justify the project and AI usage in the recorded demo.
+I designed and planned the project, set up the application, and directed its implementation, debugging, and testing. I used OpenAI Codex as a coding assistant to help write and debug application code, develop tests, and prepare documentation. I manually tested the Stage 2 workflow for creating, editing, and deleting classes and generating a report. Automated backend tests and a frontend build were also run. Official SQLAlchemy and SQLite documentation was consulted during the project; links are below.
+
+Before submission, add any other AI tools used and describe any additional code review, changes, or documentation checks you personally performed. Make sure you understand and can explain the code and design; the course requires meaningful student contribution and personal verification.
 
 ## Official references
 
