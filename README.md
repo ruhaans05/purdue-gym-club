@@ -36,4 +36,4 @@ From `backend`, run `.venv/bin/python -m unittest -v test_stage3`. From `fronten
 
 ## AI Usage
 
-OpenAI Codex assisted with generating and debugging code and developing tests. The class-management and report workflow was manually tested, and automated backend tests and a frontend build were run. See [Stage-3.md](Stage-3.md) for details.
+The project owner designed and planned the project, set up the application, and directed implementation, debugging, and testing. OpenAI Codex assisted with writing and debugging code, developing tests, and preparing documentation. The class-management and report workflow was manually tested, and automated backend tests and a frontend build were run. Official documentation was consulted during the project. See [Stage-3.md](Stage-3.md) for details and references.
